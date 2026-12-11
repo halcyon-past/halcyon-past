@@ -234,17 +234,6 @@ conda install -c conda-forge quarantine-py</code></pre>
 
 ---
 
-## 💖 Support & Sponsor
-
-<div align="center">
-  <p>If you find my open-source projects, tools, or content helpful, consider sponsoring my work on GitHub!</p>
-  <a href="https://github.com/sponsors/halcyon-past" target="_blank">
-    <img src="https://img.shields.io/badge/Sponsor%20@halcyon--past-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github-sponsors&logoColor=white" height="36"/>
-  </a>
-</div>
-
----
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </div>
