@@ -195,18 +195,7 @@ conda install -c conda-forge quarantine-py</code></pre>
 
 ---
 
-## 🏅 Badges & Achievements
-
-<div align="center">
-  <p><b>🪶 Holopin Badges</b></p>
-  <a href="https://holopin.io/@halcyonpast">
-    <img src="https://holopin.me/halcyonpast" alt="Holopin Badges" />
-  </a>
-</div>
-
----
-
-## 📊 Stats & Activity (Bento Grid)
+## 📊 Stats & Activity
 
 <div align="center">
   <table border="0" style="width: 100%; max-width: 840px; border-collapse: separate; border-spacing: 14px;">
