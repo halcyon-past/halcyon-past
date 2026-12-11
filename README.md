@@ -1,66 +1,41 @@
 <div align="center">
 
-<!-- Kinetic Motion Design Profile Card -->
-<img src="assets/intro-motion.gif" alt="Aritro Saha — Motion Design Profile Intro" width="100%" />
+<h1 style="margin-bottom: 4px;">Aritro Saha</h1>
 
-<br/><br/>
-
-<p align="center">
-  <b>Aritro Saha</b> — Software Engineer 1 at <b>Bristol Myers Squibb</b>
-  <br/>
+<p>
+  <b>Software Engineer 1</b> at <b>Bristol Myers Squibb</b> · Hyderabad, India 📍<br/>
   <i>Python • AWS • Databricks • GenAI • Distributed Systems</i>
 </p>
 
-<!-- Profile Visits Counter & Sponsor Badge -->
-<a href="https://komarev.com/ghpvc/?username=halcyon-past">
-  <img src="https://komarev.com/ghpvc/?username=halcyon-past&label=Profile+Visits&color=6e40c9&style=flat-square" alt="Profile Views"/>
-</a>&nbsp;
-<a href="https://github.com/sponsors/halcyon-past" target="_blank">
-  <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=github-sponsors" alt="Sponsor @halcyon-past"/>
-</a>
+<p>
+  <a href="https://www.aritro.cloud/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-%230969da.svg?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/aritro-saha/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://twitter.com/halcyon_past" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat-square&logo=Twitter&logoColor=white" alt="Twitter"/></a>&nbsp;
+  <a href="https://www.youtube.com/@veripyed" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat-square&logo=YouTube&logoColor=white" alt="YouTube"/></a>&nbsp;
+  <a href="https://github.com/sponsors/halcyon-past" target="_blank"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=github-sponsors&logoColor=white" alt="Sponsor @halcyon-past"/></a>&nbsp;
+  <a href="https://komarev.com/ghpvc/?username=halcyon-past"><img src="https://komarev.com/ghpvc/?username=halcyon-past&label=Visits&color=6e40c9&style=flat-square" alt="Profile Views"/></a>
+</p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🚀 Upstream & Open-Source Contributions
 
 <div align="center">
-  <table border="0" style="width: 100%; max-width: 840px; border-radius: 14px; border: 1px solid #30363d; background: #0d1117; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
-    <thead>
-      <tr style="background: #161b22; text-align: left;">
-        <th style="padding: 12px 18px; border-bottom: 1px solid #30363d; border-radius: 14px 14px 0 0;" colspan="2">
-          <span style="color: #ff5f56; font-size: 14px;">●</span>&nbsp;
-          <span style="color: #ffbd2e; font-size: 14px;">●</span>&nbsp;
-          <span style="color: #27c93f; font-size: 14px;">●</span>&nbsp;&nbsp;
-          <span style="background: #21262d; color: #58a6ff; font-family: -apple-system, BlinkMacSystemFont, monospace; font-size: 11px; padding: 3px 10px; border-radius: 6px; border: 1px solid #30363d;">📄 profile.py</span>&nbsp;
-          <span style="color: #8b949e; font-family: monospace; font-size: 11px;">git:(main) 🌿</span>
-        </th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding: 20px 22px; text-align: left; vertical-align: middle; background: #0d1117; border-radius: 0 0 0 14px;">
-<pre style="margin: 0; font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace; font-size: 13px; color: #c9d1d9; background: transparent; border: none; line-height: 1.65;">
-<span style="color: #ff7b72;">class</span> <span style="color: #ffa657; font-weight: bold;">Engineer</span>:
-    <span style="color: #ff7b72;">def</span> <span style="color: #d2a8ff;">__init__</span>(<span style="color: #79c0ff;">self</span>):
-        <span style="color: #79c0ff;">self</span>.name = <span style="color: #a5d6ff;">"Aritro Saha"</span>
-        <span style="color: #79c0ff;">self</span>.role = <span style="color: #a5d6ff;">"Software Engineer 1"</span>
-        <span style="color: #79c0ff;">self</span>.company = <span style="color: #a5d6ff;">"Bristol Myers Squibb"</span>
-        <span style="color: #79c0ff;">self</span>.location = <span style="color: #a5d6ff;">"Hyderabad, India 📍"</span>
-        <span style="color: #79c0ff;">self</span>.stack = [<span style="color: #a5d6ff;">"Python"</span>, <span style="color: #a5d6ff;">"AWS"</span>, <span style="color: #a5d6ff;">"Databricks"</span>, <span style="color: #a5d6ff;">"GenAI"</span>]
-        <span style="color: #79c0ff;">self</span>.focus = <span style="color: #a5d6ff;">"Scalable AI &amp; Big Data"</span>
-        <span style="color: #79c0ff;">self</span>.passions = [<span style="color: #a5d6ff;">"Beatboxing 🎤"</span>, <span style="color: #a5d6ff;">"Football ⚽"</span>]
-</pre>
-        </td>
-        <td align="center" style="padding: 20px; vertical-align: middle; background: #0d1117; border-radius: 0 0 14px 0;">
-          <div style="border-radius: 10px; overflow: hidden; border: 1px solid #30363d; display: inline-block; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
-            <img src="assets/anime-coding.gif" width="320" alt="Aritro Saha — Anime Coding Story" style="display: block;"/>
-          </div>
-        </td>
-      </tr>
-    </tbody>
-  </table>
+
+| Ecosystem | Project / Organization | Contribution | Impact / Focus |
+| :--- | :--- | :--- | :--- |
+| **Agentic AI & Tooling** | [**google/agents-cli**](https://github.com/google/agents-cli) | • **[Closed Issue #99](https://github.com/google/agents-cli/issues/99)**: eval optimize crashes on inline dataset dicts & relative paths (shipped in [v1.16.0](https://github.com/google/agents-cli/releases/tag/v1.16.0)) | Identified root cause & fix for inline dataset `TypeError` and subdirectory path resolution in optimization pipeline |
+| **AI Orchestration & LLMs** | [**microsoft/semantic-kernel**](https://github.com/microsoft/semantic-kernel) | • **[Merged PR #14825](https://github.com/microsoft/semantic-kernel/pull/14825)**: fix(contents): preserve AudioContent & BinaryContent in ChatMessageContent (closes [#14824](https://github.com/microsoft/semantic-kernel/issues/14824)) | Fixed serialization loss of multimodal audio and binary payloads during XML prompt round-trips |
+| **Test & Browser Automation** | [**microsoft/playwright**](https://github.com/microsoft/playwright) | • **[Merged PR #44114](https://github.com/microsoft/playwright/pull/44114)**: fix(coverage): handle empty branch locations in lcov (closes [#44113](https://github.com/microsoft/playwright/issues/44113))<br/>• **Resolved MCP Issues**: [#44091](https://github.com/microsoft/playwright/issues/44091) & [#44080](https://github.com/microsoft/playwright/issues/44080) | Patched `TypeError` crash in `CoverageReporter`; resolved 2 MCP runtime bugs with core Microsoft maintainers |
+| **Design Systems & Icons** | [**lucide-icons/lucide**](https://github.com/lucide-icons/lucide) | • **[PR #5131](https://github.com/lucide-icons/lucide/pull/5131) / [Merged PR #5325](https://github.com/lucide-icons/lucide/pull/5325)**: Pixel-grid diagonal link icon design (closes [#5131](https://github.com/lucide-icons/lucide/pull/5131)) | Designed pixel-snapped diagonal link icon; adopted and standardized as new default `link` icon in Lucide |
+| **Packaging & Infra** | [**conda-forge**](https://github.com/conda-forge/staged-recipes) | • **[Merged PR #34686](https://github.com/conda-forge/staged-recipes/pull/34686)**: Recipe for `quarantine-py` | Published & automated cross-platform conda-forge feedstock builds |
+| **Data Orchestration** | [**kestra-io/plugin-jdbc**](https://github.com/kestra-io/plugin-jdbc) | • **[Merged PR #1044](https://github.com/kestra-io/plugin-jdbc/pull/1044)**: feat(duckdb): file capture | Automated artifact capture for distributed DuckDB tasks |
+| **Compiler & Web** | [**angular/angular**](https://github.com/angular/angular) | • **Issues [#71917](https://github.com/angular/angular/issues/71917) & [#71956](https://github.com/angular/angular/issues/71956)** | Diagnosed SSR transfer cache empty Blob caching & template compiler regex memoization bugs |
+| **Python Tooling** | [**astral-sh/ruff**](https://github.com/astral-sh/ruff) | • **[Merged PR #29843](https://github.com/astral-sh/ruff/pull/29843)**: [`isort`] Expand `I001` documentation | Comprehensive guide for automatic import sorting edge cases |
+| **Web Tooling** | [**vitejs/vite**](https://github.com/vitejs/vite) | • **[Merged PR #23954](https://github.com/vitejs/vite/pull/23954)**: docs: fix ViteConf tag hover resize loop | Prevented infinite layout jitter & resize loop on ViteConf tags |
+
 </div>
 
 ---
@@ -118,34 +93,6 @@ conda install -c conda-forge quarantine-py</code></pre>
 
 ---
 
-## 🌐 Connect With Me
-
-<div align="center">
-  <a href="https://github.com/sponsors/halcyon-past" target="_blank">
-    <img src="https://img.shields.io/badge/Sponsor-%23EA4AAA.svg?style=for-the-badge&logo=github-sponsors&logoColor=white" height="30"/>
-  </a>&nbsp;
-  <a href="https://www.aritro.cloud/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-%230969da.svg?style=for-the-badge&logo=google-chrome&logoColor=white" height="30"/>
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/aritro-saha/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="30"/>
-  </a>&nbsp;
-  <a href="https://twitter.com/halcyon_past" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" height="30"/>
-  </a>&nbsp;
-  <a href="https://instagram.com/halcyon_past" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" height="30"/>
-  </a>&nbsp;
-  <a href="https://codepen.io/halcyon_past" target="_blank">
-    <img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" height="30"/>
-  </a>&nbsp;
-  <a href="https://www.youtube.com/@veripyed" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" height="30"/>
-  </a>
-</div>
-
----
-
 ## 🛠️ Languages & Tools
 
 <div align="center">
@@ -177,22 +124,44 @@ conda install -c conda-forge quarantine-py</code></pre>
 
 ---
 
-## 🚀 Upstream & Open-Source Contributions
+## 🧑‍💻 About Me
 
 <div align="center">
-
-| Ecosystem | Project / Organization | Contribution | Impact / Focus |
-| :--- | :--- | :--- | :--- |
-| **Agentic AI & Tooling** | [**google/agents-cli**](https://github.com/google/agents-cli) | • **[Closed Issue #99](https://github.com/google/agents-cli/issues/99)**: eval optimize crashes on inline dataset dicts & relative paths (shipped in [v1.16.0](https://github.com/google/agents-cli/releases/tag/v1.16.0)) | Identified root cause & fix for inline dataset `TypeError` and subdirectory path resolution in optimization pipeline |
-| **AI Orchestration & LLMs** | [**microsoft/semantic-kernel**](https://github.com/microsoft/semantic-kernel) | • **[Merged PR #14825](https://github.com/microsoft/semantic-kernel/pull/14825)**: fix(contents): preserve AudioContent & BinaryContent in ChatMessageContent (closes [#14824](https://github.com/microsoft/semantic-kernel/issues/14824)) | Fixed serialization loss of multimodal audio and binary payloads during XML prompt round-trips |
-| **Test & Browser Automation** | [**microsoft/playwright**](https://github.com/microsoft/playwright) | • **[Merged PR #44114](https://github.com/microsoft/playwright/pull/44114)**: fix(coverage): handle empty branch locations in lcov (closes [#44113](https://github.com/microsoft/playwright/issues/44113))<br/>• **Resolved MCP Issues**: [#44091](https://github.com/microsoft/playwright/issues/44091) & [#44080](https://github.com/microsoft/playwright/issues/44080) | Patched `TypeError` crash in `CoverageReporter`; resolved 2 MCP runtime bugs with core Microsoft maintainers |
-| **Design Systems & Icons** | [**lucide-icons/lucide**](https://github.com/lucide-icons/lucide) | • **[PR #5131](https://github.com/lucide-icons/lucide/pull/5131) / [Merged PR #5325](https://github.com/lucide-icons/lucide/pull/5325)**: Pixel-grid diagonal link icon design (closes [#5131](https://github.com/lucide-icons/lucide/pull/5131)) | Designed pixel-snapped diagonal link icon; adopted and standardized as new default `link` icon in Lucide |
-| **Packaging & Infra** | [**conda-forge**](https://github.com/conda-forge/staged-recipes) | • **[Merged PR #34686](https://github.com/conda-forge/staged-recipes/pull/34686)**: Recipe for `quarantine-py` | Published & automated cross-platform conda-forge feedstock builds |
-| **Data Orchestration** | [**kestra-io/plugin-jdbc**](https://github.com/kestra-io/plugin-jdbc) | • **[Merged PR #1044](https://github.com/kestra-io/plugin-jdbc/pull/1044)**: feat(duckdb): file capture | Automated artifact capture for distributed DuckDB tasks |
-| **Compiler & Web** | [**angular/angular**](https://github.com/angular/angular) | • **Issues [#71917](https://github.com/angular/angular/issues/71917) & [#71956](https://github.com/angular/angular/issues/71956)** | Diagnosed SSR transfer cache empty Blob caching & template compiler regex memoization bugs |
-| **Python Tooling** | [**astral-sh/ruff**](https://github.com/astral-sh/ruff) | • **[Merged PR #29843](https://github.com/astral-sh/ruff/pull/29843)**: [`isort`] Expand `I001` documentation | Comprehensive guide for automatic import sorting edge cases |
-| **Web Tooling** | [**vitejs/vite**](https://github.com/vitejs/vite) | • **[Merged PR #23954](https://github.com/vitejs/vite/pull/23954)**: docs: fix ViteConf tag hover resize loop | Prevented infinite layout jitter & resize loop on ViteConf tags |
-
+  <table border="0" style="width: 100%; max-width: 840px; border-radius: 14px; border: 1px solid #30363d; background: #0d1117; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+    <thead>
+      <tr style="background: #161b22; text-align: left;">
+        <th style="padding: 12px 18px; border-bottom: 1px solid #30363d; border-radius: 14px 14px 0 0;" colspan="2">
+          <span style="color: #ff5f56; font-size: 14px;">●</span>&nbsp;
+          <span style="color: #ffbd2e; font-size: 14px;">●</span>&nbsp;
+          <span style="color: #27c93f; font-size: 14px;">●</span>&nbsp;&nbsp;
+          <span style="background: #21262d; color: #58a6ff; font-family: -apple-system, BlinkMacSystemFont, monospace; font-size: 11px; padding: 3px 10px; border-radius: 6px; border: 1px solid #30363d;">📄 profile.py</span>&nbsp;
+          <span style="color: #8b949e; font-family: monospace; font-size: 11px;">git:(main) 🌿</span>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 20px 22px; text-align: left; vertical-align: middle; background: #0d1117; border-radius: 0 0 0 14px;">
+<pre style="margin: 0; font-family: 'Fira Code', 'JetBrains Mono', Consolas, monospace; font-size: 13px; color: #c9d1d9; background: transparent; border: none; line-height: 1.65;">
+<span style="color: #ff7b72;">class</span> <span style="color: #ffa657; font-weight: bold;">Engineer</span>:
+    <span style="color: #ff7b72;">def</span> <span style="color: #d2a8ff;">__init__</span>(<span style="color: #79c0ff;">self</span>):
+        <span style="color: #79c0ff;">self</span>.name = <span style="color: #a5d6ff;">"Aritro Saha"</span>
+        <span style="color: #79c0ff;">self</span>.role = <span style="color: #a5d6ff;">"Software Engineer 1"</span>
+        <span style="color: #79c0ff;">self</span>.company = <span style="color: #a5d6ff;">"Bristol Myers Squibb"</span>
+        <span style="color: #79c0ff;">self</span>.location = <span style="color: #a5d6ff;">"Hyderabad, India 📍"</span>
+        <span style="color: #79c0ff;">self</span>.stack = [<span style="color: #a5d6ff;">"Python"</span>, <span style="color: #a5d6ff;">"AWS"</span>, <span style="color: #a5d6ff;">"Databricks"</span>, <span style="color: #a5d6ff;">"GenAI"</span>]
+        <span style="color: #79c0ff;">self</span>.focus = <span style="color: #a5d6ff;">"Scalable AI &amp; Big Data"</span>
+        <span style="color: #79c0ff;">self</span>.passions = [<span style="color: #a5d6ff;">"Beatboxing 🎤"</span>, <span style="color: #a5d6ff;">"Football ⚽"</span>]
+</pre>
+        </td>
+        <td align="center" style="padding: 20px; vertical-align: middle; background: #0d1117; border-radius: 0 0 14px 0;">
+          <div style="border-radius: 10px; overflow: hidden; border: 1px solid #30363d; display: inline-block; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+            <img src="assets/anime-coding.gif" width="320" alt="Aritro Saha — Anime Coding Story" style="display: block;"/>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
 </div>
 
 ---
