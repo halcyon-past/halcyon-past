@@ -11,7 +11,8 @@
   <a href="https://www.aritro.cloud/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-%230969da.svg?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/aritro-saha/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="https://twitter.com/halcyon_past" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat-square&logo=Twitter&logoColor=white" alt="Twitter"/></a>&nbsp;
-  <a href="https://www.youtube.com/@veripyed" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat-square&logo=YouTube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.youtube.com/@veripyed" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat-square&logo=YouTube&logoColor=white" alt="YouTube"/></a>&nbsp;
+  <a href="https://komarev.com/ghpvc/?username=halcyon-past"><img src="https://komarev.com/ghpvc/?username=halcyon-past&label=Visits&color=6e40c9&style=flat-square" alt="Profile Views"/></a>
 </p>
 
 </div>
