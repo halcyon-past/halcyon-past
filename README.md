@@ -13,6 +13,7 @@
   <a href="https://twitter.com/halcyon_past" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat-square&logo=Twitter&logoColor=white" alt="Twitter"/></a>&nbsp;
   <a href="https://www.youtube.com/@veripyed" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=flat-square&logo=YouTube&logoColor=white" alt="YouTube"/></a>&nbsp;
   <a href="https://github.com/sponsors/halcyon-past" target="_blank"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=flat-square&logo=github-sponsors&logoColor=white" alt="Sponsor @halcyon-past"/></a>&nbsp;
+  <a href="https://buymeacoffee.com/aritrosaha" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-%23FFDD00.svg?style=flat-square&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee"/></a>&nbsp;
   <a href="https://komarev.com/ghpvc/?username=halcyon-past"><img src="https://komarev.com/ghpvc/?username=halcyon-past&label=Visits&color=6e40c9&style=flat-square" alt="Profile Views"/></a>
 </p>
 
