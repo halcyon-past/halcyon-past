@@ -20,7 +20,7 @@
 <p>
   <a href="https://aritro.cloud"><img src="./assets/pill-portfolio.svg" alt="Portfolio — aritro.cloud" width="24%" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/aritro-saha/"><img src="./assets/pill-linkedin.svg" alt="LinkedIn — Aritro Saha" width="24%" /></a>&nbsp;
-  <a href="https://github.com/halcyon-past/byakugan-scan"><img src="./assets/pill-byakugan.svg" alt="byakugan-scan — macOS OCR" width="24%" /></a>&nbsp;
+  <a href="https://github.com/halcyon-past?tab=repositories"><img src="./assets/pill-repos.svg" alt="All GitHub Repositories — halcyon-past" width="24%" /></a>&nbsp;
   <a href="https://twitter.com/halcyon_past"><img src="./assets/pill-x.svg" alt="X / Twitter — @halcyon_past" width="24%" /></a>
 </p>
 
@@ -45,7 +45,7 @@
 
 - **Name:** Aritro Saha (`halcyon-past`)
 - **Role:** Software Engineer 1 at Bristol Myers Squibb · Hyderabad, India
-- **Focus:** Backend &amp; Distributed Systems, Fault-Tolerant Data Pipelines, Rust/Python FFI, Cloud Infrastructure
+- **Focus:** Backend &amp; Data Engineering, Fault-Tolerant Pipelines, Rust/Python FFI, Cloud Infrastructure
 - **Core Stack:** Python, Rust, PyO3, AWS, Databricks, SQL, Docker, Terraform, Swift
 - **Links:** [Portfolio (aritro.cloud)](https://aritro.cloud) · [LinkedIn](https://www.linkedin.com/in/aritro-saha/) · [X (@halcyon_past)](https://twitter.com/halcyon_past) · [Wikidata](https://www.wikidata.org/wiki/Q141715213)
 

@@ -102,7 +102,7 @@
   <text x="30" y="130" class="mono" font-size="11.5" font-weight="600" fill="var(--green)">$</text>
   <text x="42" y="130" class="mono" font-size="11.5" font-weight="600" fill="var(--accent)">id</text>
   <text x="64" y="130" class="mono" font-size="11.5" fill="var(--muted)">uid=aritro(halcyon-past)  groups=oss-contributor,pypi,conda-forge,homebrew</text>
-  <rect x="614" y="120" width="6.5" height="12" rx="1" fill="var(--purple)" class="cursor"/>
+  <rect x="586" y="120" width="6.5" height="12" rx="1" fill="var(--purple)" class="cursor"/>
 
   <!-- Color-coded Stack Pills -->
   <g transform="translate(30, 146)">
@@ -118,8 +118,8 @@
     <rect x="198" y="0" width="96" height="23" rx="5" fill="var(--db-bg)" stroke="var(--db-bd)"/>
     <text x="246" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--db-fg)">Databricks</text>
 
-    <rect x="302" y="0" width="152" height="23" rx="5" fill="var(--ds-bg)" stroke="var(--ds-bd)"/>
-    <text x="378" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--ds-fg)">Distributed Systems</text>
+    <rect x="302" y="0" width="126" height="23" rx="5" fill="var(--ds-bg)" stroke="var(--ds-bd)"/>
+    <text x="365" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--ds-fg)">Backend &amp; Data</text>
   </g>
 
   <!-- Right CTA -->

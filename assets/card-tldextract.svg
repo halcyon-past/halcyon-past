@@ -99,7 +99,7 @@
 
   <!-- Header -->
   <text x="20" y="30" class="mono" font-size="10.5" fill="var(--rust)">02 // RUST + PYO3 FFI</text>
-  <text x="400" y="30" text-anchor="end" class="mono" font-size="10.5" fill="var(--accent)">abi3 · 0 deps ↗</text>
+  <text x="400" y="30" text-anchor="end" class="mono" font-size="10.5" fill="var(--accent)">abi3 · ~0.83ms cold ↗</text>
 
   <text x="20" y="58" class="sans" font-size="18.5" font-weight="700" fill="var(--text)">tldextract-rs</text>
   <text x="20" y="78" class="sans" font-size="12.5" fill="var(--muted)">1-line drop-in Rust replacement for Python tldextract via PyO3.</text>
@@ -117,17 +117,17 @@
   </g>
 
   <text x="34" y="140" class="mono" font-size="11" fill="var(--text)">tldextract-rs</text>
-  <rect x="140" y="130" width="166" height="12" rx="3" fill="var(--bar-track)"/>
+  <rect x="140" y="130" width="160" height="12" rx="3" fill="var(--bar-track)"/>
   <g clip-path="url(#bar-clip)">
     <rect x="140" y="130" width="160" height="12" rx="3" fill="url(#t-accent)" class="rust-bar"/>
     <rect x="140" y="130" width="36" height="12" fill="url(#sheen-grad)" class="bar-sheen"/>
   </g>
-  <text x="388" y="140" text-anchor="end" class="mono" font-size="10.5" fill="var(--rust)">100x+ faster</text>
+  <text x="388" y="140" text-anchor="end" class="mono" font-size="10.5" fill="var(--rust)">100x+ batch</text>
 
-  <text x="34" y="166" class="mono" font-size="11" fill="var(--muted)">python std</text>
-  <rect x="140" y="156" width="166" height="12" rx="3" fill="var(--bar-track)"/>
+  <text x="34" y="166" class="mono" font-size="11" fill="var(--muted)">tldextract (py)</text>
+  <rect x="140" y="156" width="160" height="12" rx="3" fill="var(--bar-track)"/>
   <rect x="140" y="156" width="12" height="12" rx="3" fill="var(--muted)" class="py-bar"/>
-  <text x="388" y="166" text-anchor="end" class="mono" font-size="10.5" fill="var(--muted)">~0.83ms cold</text>
+  <text x="388" y="166" text-anchor="end" class="mono" font-size="10.5" fill="var(--muted)">1x baseline</text>
 
   <!-- Footer metrics -->
   <g transform="translate(20, 200)">
