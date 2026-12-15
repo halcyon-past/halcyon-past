@@ -1,37 +1,27 @@
 <div align="center">
 
-<a href="https://aritro.cloud">
-  <img src="./assets/hero.svg" alt="Aritro Saha (halcyon-past) — Software Engineer at Bristol Myers Squibb in Hyderabad, India. Focus: Backend and Distributed Systems, Python, Rust, AWS, Databricks." width="100%" />
-</a>
-
-<br/><br/>
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/halcyon-past/quarantine">
-        <img src="./assets/card-quarantine.svg" alt="quarantine-py — Zero-dependency Dead-Letter Queue for Python batch and async loops with atomic disk rename, S3/GCS/Databricks Unity Catalog/Redis backends, and 90%+ branch coverage on PyPI and conda-forge." width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/halcyon-past/tldextract-rs">
-        <img src="./assets/card-tldextract.svg" alt="tldextract-rs — 1-line drop-in Rust replacement for Python tldextract via PyO3 with abi3 wheels, zero Python runtime dependencies, compile-time static PSL trie, ~0.83ms cold start, rayon GIL-free batching, and forbid(unsafe_code)." width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<a href="https://github.com/halcyon-past/byakugan-scan">
-  <img src="./assets/card-craft.svg" alt="byakugan-scan — Instant 100% offline in-memory screen OCR, QR code, and barcode scanner for macOS built in Swift with Apple Vision, distributed via Homebrew Cask." width="100%" />
-</a>
-
-<br/><br/>
+<p>
+  <a href="https://aritro.cloud">
+    <img src="./assets/hero.svg" alt="Aritro Saha (halcyon-past) — Software Engineer at Bristol Myers Squibb in Hyderabad, India. Focus: Backend and Distributed Systems, Python, Rust, AWS, Databricks." width="100%" />
+  </a>
+</p>
 
 <p>
-  <a href="https://aritro.cloud"><img src="./assets/pill-portfolio.svg" alt="Portfolio — aritro.cloud" width="190" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/aritro-saha/"><img src="./assets/pill-linkedin.svg" alt="LinkedIn — Aritro Saha" width="190" /></a>&nbsp;
-  <a href="https://github.com/halcyon-past/byakugan-scan"><img src="./assets/pill-byakugan.svg" alt="byakugan-scan — macOS OCR" width="190" /></a>&nbsp;
-  <a href="https://twitter.com/halcyon_past"><img src="./assets/pill-x.svg" alt="X / Twitter — @halcyon_past" width="190" /></a>
+  <a href="https://github.com/halcyon-past/quarantine"><img src="./assets/card-quarantine.svg" alt="quarantine-py — Zero-dependency Dead-Letter Queue for Python batch and async loops with atomic disk rename, S3/GCS/Databricks Unity Catalog/Redis backends, and 90%+ branch coverage on PyPI and conda-forge." width="49.2%" /></a>&nbsp;
+  <a href="https://github.com/halcyon-past/tldextract-rs"><img src="./assets/card-tldextract.svg" alt="tldextract-rs — 1-line drop-in Rust replacement for Python tldextract via PyO3 with abi3 wheels, zero Python runtime dependencies, compile-time static PSL trie, ~0.83ms cold start, rayon GIL-free batching, and forbid(unsafe_code)." width="49.2%" /></a>
+</p>
+
+<p>
+  <a href="https://github.com/halcyon-past/byakugan-scan">
+    <img src="./assets/card-craft.svg" alt="byakugan-scan — Instant 100% offline in-memory screen OCR, QR code, and barcode scanner for macOS built in Swift with Apple Vision, distributed via Homebrew Cask." width="100%" />
+  </a>
+</p>
+
+<p>
+  <a href="https://aritro.cloud"><img src="./assets/pill-portfolio.svg" alt="Portfolio — aritro.cloud" width="24%" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/aritro-saha/"><img src="./assets/pill-linkedin.svg" alt="LinkedIn — Aritro Saha" width="24%" /></a>&nbsp;
+  <a href="https://github.com/halcyon-past/byakugan-scan"><img src="./assets/pill-byakugan.svg" alt="byakugan-scan — macOS OCR" width="24%" /></a>&nbsp;
+  <a href="https://twitter.com/halcyon_past"><img src="./assets/pill-x.svg" alt="X / Twitter — @halcyon_past" width="24%" /></a>
 </p>
 
 </div>

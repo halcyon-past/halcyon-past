@@ -83,6 +83,13 @@
   <!-- Architecture Micro-Diagram -->
   <rect x="20" y="94" width="380" height="90" rx="8" fill="var(--surface)" stroke="var(--border)"/>
 
+  <path d="M 110 125 L 162 125" stroke="var(--border)" stroke-width="1.5"/>
+  <path d="M 250 118 L 302 118" stroke="var(--green)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <path d="M 250 129 C 276 129, 276 156, 302 156" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <circle cx="110" cy="118" r="3" fill="var(--green)" class="pkt-ok"/>
+  <circle cx="110" cy="125" r="3" fill="var(--amber)" class="pkt-dlq"/>
+
   <rect x="32" y="112" width="78" height="26" rx="5" fill="var(--bg)" stroke="var(--border)"/>
   <text x="71" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="var(--text)">batch[10k]</text>
 
@@ -94,13 +101,6 @@
 
   <rect x="302" y="144" width="86" height="24" rx="5" fill="var(--amber-bg)" stroke="var(--amber)"/>
   <text x="345" y="160" text-anchor="middle" class="mono" font-size="10" fill="var(--amber)">S3 / UC DLQ</text>
-
-  <path d="M 110 125 L 162 125" stroke="var(--border)" stroke-width="1.5"/>
-  <path d="M 250 118 L 302 118" stroke="var(--green)" stroke-width="1.5" stroke-opacity="0.7"/>
-  <path d="M 250 129 C 276 129, 276 156, 302 156" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="3 3"/>
-
-  <circle cx="110" cy="118" r="3" fill="var(--green)" class="pkt-ok"/>
-  <circle cx="110" cy="125" r="3" fill="var(--amber)" class="pkt-dlq"/>
 
   <!-- Footer metrics -->
   <g transform="translate(20, 200)">
