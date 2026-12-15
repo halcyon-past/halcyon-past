@@ -7,7 +7,10 @@
     .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
   </style>
   <rect x="0.5" y="0.5" width="199" height="37" rx="8" fill="var(--bg)" stroke="var(--border)"/>
-  <circle cx="16" cy="19" r="3.5" fill="var(--accent)"/>
-  <text x="28" y="23" class="mono" font-size="12" fill="var(--text)">LinkedIn</text>
+  <!-- LinkedIn icon -->
+  <g transform="translate(12, 12)" fill="var(--accent)">
+    <path d="M12.2 0H1.8C0.8 0 0 0.8 0 1.8v10.4C0 13.2 0.8 14 1.8 14h10.4c1 0 1.8-0.8 1.8-1.8V1.8C14 0.8 13.2 0 12.2 0zM4.2 11.8H2.1V5.2h2.1v6.6zM3.1 4.3c-0.7 0-1.2-0.5-1.2-1.2s0.5-1.2 1.2-1.2 1.2 0.5 1.2 1.2-0.5 1.2-1.2 1.2zm8.7 7.5H9.7V8.4c0-0.8 0-1.9-1.1-1.9s-1.3 0.9-1.3 1.8v3.5H5.2V5.2h2v0.9h0c0.3-0.5 1-1.1 2-1.1 2.1 0 2.6 1.4 2.6 3.2v3.6z"/>
+  </g>
+  <text x="33" y="23" class="mono" font-size="12" fill="var(--text)">LinkedIn</text>
   <text x="184" y="23" text-anchor="end" class="mono" font-size="12" fill="var(--accent)">↗</text>
 </svg>
