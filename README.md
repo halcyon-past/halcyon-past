@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://aritro.cloud">
-    <img src="./assets/hero.svg" alt="Aritro Saha (halcyon-past) — Software Engineer at Bristol Myers Squibb in Hyderabad, India. Focus: Backend and Distributed Systems, Python, Rust, AWS, Databricks." width="100%" />
+    <img src="./assets/hero.svg" alt="Aritro Saha (halcyon-past) — Software Engineer at Bristol Myers Squibb in Hyderabad, India. Focus: Backend and Data Engineering, Python, Rust, AWS, Databricks." width="100%" />
   </a>
 </p>
 
@@ -47,7 +47,7 @@
 - **Role:** Software Engineer 1 at Bristol Myers Squibb · Hyderabad, India
 - **Focus:** Backend &amp; Data Engineering, Fault-Tolerant Pipelines, Rust/Python FFI, Cloud Infrastructure
 - **Core Stack:** Python, Rust, PyO3, AWS, Databricks, SQL, Docker, Terraform, Swift
-- **Links:** [Portfolio (aritro.cloud)](https://aritro.cloud) · [LinkedIn](https://www.linkedin.com/in/aritro-saha/) · [X (@halcyon_past)](https://twitter.com/halcyon_past) · [Wikidata](https://www.wikidata.org/wiki/Q141715213)
+- **Links:** [Portfolio (aritro.cloud)](https://aritro.cloud) · [LinkedIn](https://www.linkedin.com/in/aritro-saha/) · [X (@halcyon_past)](https://twitter.com/halcyon_past)
 
 #### Flagship Systems
 1. **[quarantine (`quarantine-py`)](https://github.com/halcyon-past/quarantine)** — Zero-dependency dead-letter queue decorator for Python batch and async loops. Features atomic disk rename isolation, pluggable S3, GCS, Azure, Databricks Unity Catalog Volumes, and Redis backends, Hypothesis property-based tests, and 90%+ branch coverage. Published on [PyPI](https://pypi.org/project/quarantine-py/) and [conda-forge](https://anaconda.org/conda-forge/quarantine-py).
