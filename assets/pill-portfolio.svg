@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 38" width="200" height="38" role="img" aria-label="Portfolio aritro.cloud">
+  <style>
+    :root { --bg: rgba(9, 105, 218, 0.06); --border: rgba(9, 105, 218, 0.32); --text: #1f2328; --accent: #0969da; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: rgba(88, 166, 255, 0.09); --border: rgba(88, 166, 255, 0.32); --text: #f0f6fc; --accent: #58a6ff; }
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="199" height="37" rx="8" fill="var(--bg)" stroke="var(--border)"/>
+  <circle cx="16" cy="19" r="3.5" fill="var(--accent)"/>
+  <text x="28" y="23" class="mono" font-size="12" fill="var(--text)">aritro.cloud</text>
+  <text x="184" y="23" text-anchor="end" class="mono" font-size="12" fill="var(--accent)">↗</text>
+</svg>

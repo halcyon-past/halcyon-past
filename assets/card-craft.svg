@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 94" width="100%" role="img" aria-label="byakugan-scan — Native macOS OCR and Barcode Scanner">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --purple: #8250df;
+      --cyan-bg: rgba(9, 105, 218, 0.08);
+      --cyan-bd: rgba(9, 105, 218, 0.35);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --text: #f0f6fc;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --purple: #a371f7;
+        --cyan-bg: rgba(88, 166, 255, 0.12);
+        --cyan-bd: rgba(88, 166, 255, 0.38);
+      }
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+
+    @keyframes sweep {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(38px); }
+    }
+    .scanline { animation: sweep 2.8s ease-in-out infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="c-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--accent)"/>
+      <stop offset="100%" stop-color="var(--purple)"/>
+    </linearGradient>
+    <clipPath id="c-clip">
+      <rect x="0.5" y="0.5" width="859" height="93" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#c-clip)">
+    <rect x="0" y="0" width="860" height="94" fill="var(--bg)"/>
+    <rect x="0" y="0" width="860" height="2.5" fill="url(#c-accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="93" rx="10" fill="none" stroke="var(--border)"/>
+
+  <!-- Mini Apple Vision Viewfinder -->
+  <rect x="20" y="19" width="56" height="56" rx="8" fill="var(--cyan-bg)" stroke="var(--cyan-bd)"/>
+  <path d="M 28 31 L 28 25 L 34 25 M 62 25 L 68 25 L 68 31 M 28 63 L 28 69 L 34 69 M 62 69 L 68 69 L 68 63" fill="none" stroke="var(--purple)" stroke-width="1.6"/>
+  <rect x="31" y="38" width="34" height="3" rx="1.5" fill="var(--muted)" opacity="0.45"/>
+  <rect x="31" y="46" width="24" height="3" rx="1.5" fill="var(--muted)" opacity="0.45"/>
+  <rect x="26" y="26" width="44" height="3" rx="1.5" fill="url(#c-accent)" class="scanline"/>
+
+  <!-- Copy -->
+  <text x="94" y="35" class="mono" font-size="10.5" fill="var(--purple)">03 // OFF-HOURS MACOS CRAFT · SWIFT + APPLE VISION</text>
+  <text x="94" y="58" class="sans" font-size="16" font-weight="700" fill="var(--text)">byakugan-scan</text>
+  <text x="218" y="58" class="sans" font-size="13" fill="var(--muted)">— Instant, 100% offline in-memory screen OCR &amp; QR scanner for macOS.</text>
+  <text x="94" y="76" class="mono" font-size="11" fill="var(--muted)">brew install --cask halcyon-past/tap/byakugan-scan</text>
+
+  <!-- Right CTA -->
+  <rect x="706" y="34" width="132" height="26" rx="6" fill="var(--cyan-bg)" stroke="var(--cyan-bd)"/>
+  <text x="772" y="51" text-anchor="middle" class="mono" font-size="11" fill="var(--accent)">Homebrew Cask ↗</text>
+</svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 186" width="100%" role="img" aria-label="Aritro Saha — Backend and Distributed Systems">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --bracket: #8c959f;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --purple: #8250df;
+      --green: #1a7f37;
+      --green-soft: rgba(26, 127, 55, 0.16);
+      --grid: rgba(31, 35, 40, 0.04);
+      --py-bg: rgba(9, 105, 218, 0.08); --py-bd: rgba(9, 105, 218, 0.35); --py-fg: #0969da;
+      --rs-bg: rgba(207, 70, 33, 0.08); --rs-bd: rgba(207, 70, 33, 0.35); --rs-fg: #bc4c00;
+      --aws-bg: rgba(154, 103, 0, 0.08); --aws-bd: rgba(154, 103, 0, 0.35); --aws-fg: #9a6700;
+      --db-bg: rgba(207, 34, 46, 0.08); --db-bd: rgba(207, 34, 46, 0.35); --db-fg: #cf222e;
+      --ds-bg: rgba(130, 80, 223, 0.08); --ds-bd: rgba(130, 80, 223, 0.35); --ds-fg: #8250df;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --bracket: #484f58;
+        --text: #f0f6fc;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --purple: #a371f7;
+        --green: #3fb950;
+        --green-soft: rgba(63, 185, 80, 0.22);
+        --grid: rgba(240, 246, 252, 0.035);
+        --py-bg: rgba(88, 166, 255, 0.12); --py-bd: rgba(88, 166, 255, 0.38); --py-fg: #79c0ff;
+        --rs-bg: rgba(247, 129, 102, 0.12); --rs-bd: rgba(247, 129, 102, 0.38); --rs-fg: #ffa198;
+        --aws-bg: rgba(210, 153, 34, 0.12); --aws-bd: rgba(210, 153, 34, 0.38); --aws-fg: #e3b341;
+        --db-bg: rgba(255, 123, 114, 0.12); --db-bd: rgba(255, 123, 114, 0.38); --db-fg: #ff7b72;
+        --ds-bg: rgba(163, 113, 247, 0.14); --ds-bd: rgba(163, 113, 247, 0.42); --ds-fg: #d2a8ff;
+      }
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { r: 4.5; opacity: 1; }
+      50% { r: 7.5; opacity: 0.3; }
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .status-ring { animation: pulse 2.6s ease-in-out infinite; }
+    .cursor { animation: blink 1.1s steps(1, end) infinite; }
+  </style>
+
+  <defs>
+    <pattern id="hairline-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="var(--grid)" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="top-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--accent)"/>
+      <stop offset="55%" stop-color="var(--purple)"/>
+      <stop offset="100%" stop-color="var(--green)"/>
+    </linearGradient>
+    <radialGradient id="hero-glow" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="var(--purple)" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="var(--accent)" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="var(--bg)" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="0.5" width="859" height="185" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="860" height="186" fill="var(--bg)"/>
+    <rect x="0" y="0" width="860" height="186" fill="url(#hairline-grid)"/>
+    <rect x="0" y="0" width="860" height="186" fill="url(#hero-glow)"/>
+    <rect x="0" y="0" width="860" height="3" fill="url(#top-accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="185" rx="10" fill="none" stroke="var(--border)"/>
+
+  <!-- Schematic corner registration marks -->
+  <path d="M 14 24 L 14 16 L 22 16" fill="none" stroke="var(--accent)" stroke-width="1.3" opacity="0.7"/>
+  <path d="M 838 16 L 846 16 L 846 24" fill="none" stroke="var(--green)" stroke-width="1.3" opacity="0.7"/>
+  <path d="M 14 164 L 14 172 L 22 172" fill="none" stroke="var(--purple)" stroke-width="1.3" opacity="0.7"/>
+  <path d="M 838 172 L 846 172 L 846 164" fill="none" stroke="var(--accent)" stroke-width="1.3" opacity="0.7"/>
+
+  <!-- Top metadata bar -->
+  <text x="30" y="38" class="mono" font-size="11" fill="var(--muted)" letter-spacing="0.06em">HALCYON-PAST // HYDERABAD, IN</text>
+
+  <!-- Live status pill -->
+  <rect x="604" y="21" width="226" height="26" rx="13" fill="var(--surface)" stroke="var(--border)"/>
+  <circle cx="622" cy="34" r="5" fill="var(--green-soft)" class="status-ring"/>
+  <circle cx="622" cy="34" r="3.2" fill="var(--green)"/>
+  <text x="634" y="38" class="mono" font-size="11" fill="var(--text)">SWE @ Bristol Myers Squibb</text>
+
+  <!-- Name & Editorial Intro -->
+  <text x="30" y="80" class="sans" font-size="31" font-weight="700" fill="var(--text)" letter-spacing="-0.02em">Aritro Saha</text>
+  <text x="30" y="106" class="sans" font-size="14.5" fill="var(--muted)">I build things that don't page you at 3 AM — fault-tolerant Python pipelines, Rust FFI, and zero-telemetry tools.</text>
+
+  <!-- Real Unix id command line -->
+  <text x="30" y="130" class="mono" font-size="11.5" font-weight="600" fill="var(--green)">$</text>
+  <text x="42" y="130" class="mono" font-size="11.5" font-weight="600" fill="var(--accent)">id</text>
+  <text x="64" y="130" class="mono" font-size="11.5" fill="var(--muted)">uid=aritro(halcyon-past)  groups=oss-contributor,pypi,conda-forge,homebrew</text>
+  <rect x="614" y="120" width="6.5" height="12" rx="1" fill="var(--purple)" class="cursor"/>
+
+  <!-- Color-coded Stack Pills -->
+  <g transform="translate(30, 146)">
+    <rect x="0" y="0" width="68" height="23" rx="5" fill="var(--py-bg)" stroke="var(--py-bd)"/>
+    <text x="34" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--py-fg)">Python</text>
+
+    <rect x="76" y="0" width="56" height="23" rx="5" fill="var(--rs-bg)" stroke="var(--rs-bd)"/>
+    <text x="104" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--rs-fg)">Rust</text>
+
+    <rect x="140" y="0" width="50" height="23" rx="5" fill="var(--aws-bg)" stroke="var(--aws-bd)"/>
+    <text x="165" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--aws-fg)">AWS</text>
+
+    <rect x="198" y="0" width="96" height="23" rx="5" fill="var(--db-bg)" stroke="var(--db-bd)"/>
+    <text x="246" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--db-fg)">Databricks</text>
+
+    <rect x="302" y="0" width="152" height="23" rx="5" fill="var(--ds-bg)" stroke="var(--ds-bd)"/>
+    <text x="378" y="15.5" text-anchor="middle" class="mono" font-size="11" fill="var(--ds-fg)">Distributed Systems</text>
+  </g>
+
+  <!-- Right CTA -->
+  <text x="830" y="162" text-anchor="end" class="mono" font-size="11.5" fill="var(--accent)">aritro.cloud ↗</text>
+</svg>

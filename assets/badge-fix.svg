@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 22" width="64" height="22" role="img" aria-label="Bugfix PR">
+  <style>
+    :root { --bg: rgba(9, 105, 218, 0.09); --bd: rgba(9, 105, 218, 0.36); --fg: #0969da; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: rgba(88, 166, 255, 0.13); --bd: rgba(88, 166, 255, 0.4); --fg: #58a6ff; }
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="63" height="21" rx="5" fill="var(--bg)" stroke="var(--bd)"/>
+  <circle cx="13" cy="11" r="3" fill="var(--fg)"/>
+  <text x="24" y="14.5" class="mono" font-size="10.5" font-weight="600" fill="var(--fg)">FIX</text>
+</svg>

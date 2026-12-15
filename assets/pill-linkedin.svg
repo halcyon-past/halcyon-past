@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 38" width="200" height="38" role="img" aria-label="LinkedIn Profile">
+  <style>
+    :root { --bg: rgba(26, 127, 55, 0.06); --border: rgba(26, 127, 55, 0.32); --text: #1f2328; --accent: #1a7f37; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: rgba(63, 185, 80, 0.09); --border: rgba(63, 185, 80, 0.32); --text: #f0f6fc; --accent: #3fb950; }
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="199" height="37" rx="8" fill="var(--bg)" stroke="var(--border)"/>
+  <circle cx="16" cy="19" r="3.5" fill="var(--accent)"/>
+  <text x="28" y="23" class="mono" font-size="12" fill="var(--text)">LinkedIn</text>
+  <text x="184" y="23" text-anchor="end" class="mono" font-size="12" fill="var(--accent)">↗</text>
+</svg>

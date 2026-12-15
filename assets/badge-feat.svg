@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 22" width="64" height="22" role="img" aria-label="Feature PR">
+  <style>
+    :root { --bg: rgba(26, 127, 55, 0.1); --bd: rgba(26, 127, 55, 0.38); --fg: #1a7f37; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: rgba(63, 185, 80, 0.14); --bd: rgba(63, 185, 80, 0.42); --fg: #3fb950; }
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="63" height="21" rx="5" fill="var(--bg)" stroke="var(--bd)"/>
+  <circle cx="13" cy="11" r="3" fill="var(--fg)"/>
+  <text x="22" y="14.5" class="mono" font-size="10.5" font-weight="600" fill="var(--fg)">FEAT</text>
+</svg>

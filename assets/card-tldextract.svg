@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 238" width="100%" role="img" aria-label="tldextract-rs — Rust-backed domain extraction for Python">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --rust: #cf4621;
+      --amber: #d97706;
+      --bar-track: #eaeef2;
+      --green-bg: rgba(26, 127, 55, 0.08); --green-bd: rgba(26, 127, 55, 0.35); --green-fg: #1a7f37;
+      --rs-bg: rgba(207, 70, 33, 0.08); --rs-bd: rgba(207, 70, 33, 0.35); --rs-fg: #bc4c00;
+      --blue-bg: rgba(9, 105, 218, 0.08); --blue-bd: rgba(9, 105, 218, 0.35); --blue-fg: #0969da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --text: #f0f6fc;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --rust: #f78166;
+        --amber: #e3b341;
+        --bar-track: #21262d;
+        --green-bg: rgba(63, 185, 80, 0.12); --green-bd: rgba(63, 185, 80, 0.38); --green-fg: #3fb950;
+        --rs-bg: rgba(247, 129, 102, 0.12); --rs-bd: rgba(247, 129, 102, 0.38); --rs-fg: #ffa198;
+        --blue-bg: rgba(88, 166, 255, 0.12); --blue-bd: rgba(88, 166, 255, 0.38); --blue-fg: #79c0ff;
+      }
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+
+    @keyframes rustRace {
+      0% { transform: scaleX(0.04); }
+      14%, 88% { transform: scaleX(1); }
+      100% { transform: scaleX(0.04); }
+    }
+    @keyframes pyCrawl {
+      0% { transform: scaleX(0.15); }
+      70%, 88% { transform: scaleX(1); }
+      100% { transform: scaleX(0.15); }
+    }
+    @keyframes sheen {
+      0%, 16% { transform: translateX(-40px); opacity: 0; }
+      25% { opacity: 0.75; }
+      55% { transform: translateX(170px); opacity: 0; }
+      100% { transform: translateX(170px); opacity: 0; }
+    }
+    @keyframes coreTick {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+
+    .rust-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: rustRace 3.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .py-bar {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: pyCrawl 3.8s linear infinite;
+    }
+    .bar-sheen {
+      animation: sheen 3.8s ease-in-out infinite;
+    }
+    .c1 { animation: coreTick 1.2s ease-in-out infinite 0s; }
+    .c2 { animation: coreTick 1.2s ease-in-out infinite 0.3s; }
+    .c3 { animation: coreTick 1.2s ease-in-out infinite 0.6s; }
+    .c4 { animation: coreTick 1.2s ease-in-out infinite 0.9s; }
+  </style>
+
+  <defs>
+    <linearGradient id="t-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--rust)"/>
+      <stop offset="100%" stop-color="var(--amber)"/>
+    </linearGradient>
+    <linearGradient id="sheen-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="t-clip">
+      <rect x="0.5" y="0.5" width="419" height="237" rx="10"/>
+    </clipPath>
+    <clipPath id="bar-clip">
+      <rect x="140" y="130" width="160" height="12" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#t-clip)">
+    <rect x="0" y="0" width="420" height="238" fill="var(--bg)"/>
+    <rect x="0" y="0" width="420" height="2.5" fill="url(#t-accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="237" rx="10" fill="none" stroke="var(--border)"/>
+
+  <!-- Header -->
+  <text x="20" y="30" class="mono" font-size="10.5" fill="var(--rust)">02 // RUST + PYO3 FFI</text>
+  <text x="400" y="30" text-anchor="end" class="mono" font-size="10.5" fill="var(--accent)">abi3 · 0 deps ↗</text>
+
+  <text x="20" y="58" class="sans" font-size="18.5" font-weight="700" fill="var(--text)">tldextract-rs</text>
+  <text x="20" y="78" class="sans" font-size="12.5" fill="var(--muted)">1-line drop-in Rust replacement for Python tldextract via PyO3.</text>
+
+  <!-- Latency / Architecture Panel -->
+  <rect x="20" y="94" width="380" height="90" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+
+  <text x="34" y="116" class="mono" font-size="10.5" fill="var(--muted)">THROUGHPUT &amp; MULTI-CORE BATCH</text>
+  <!-- 4 animated rayon worker core indicators -->
+  <g transform="translate(344, 108)">
+    <rect x="0" y="0" width="9" height="9" rx="2" fill="var(--rust)" class="c1"/>
+    <rect x="12" y="0" width="9" height="9" rx="2" fill="var(--rust)" class="c2"/>
+    <rect x="24" y="0" width="9" height="9" rx="2" fill="var(--amber)" class="c3"/>
+    <rect x="36" y="0" width="9" height="9" rx="2" fill="var(--amber)" class="c4"/>
+  </g>
+
+  <text x="34" y="140" class="mono" font-size="11" fill="var(--text)">tldextract-rs</text>
+  <rect x="140" y="130" width="166" height="12" rx="3" fill="var(--bar-track)"/>
+  <g clip-path="url(#bar-clip)">
+    <rect x="140" y="130" width="160" height="12" rx="3" fill="url(#t-accent)" class="rust-bar"/>
+    <rect x="140" y="130" width="36" height="12" fill="url(#sheen-grad)" class="bar-sheen"/>
+  </g>
+  <text x="388" y="140" text-anchor="end" class="mono" font-size="10.5" fill="var(--rust)">100x+ faster</text>
+
+  <text x="34" y="166" class="mono" font-size="11" fill="var(--muted)">python std</text>
+  <rect x="140" y="156" width="166" height="12" rx="3" fill="var(--bar-track)"/>
+  <rect x="140" y="156" width="12" height="12" rx="3" fill="var(--muted)" class="py-bar"/>
+  <text x="388" y="166" text-anchor="end" class="mono" font-size="10.5" fill="var(--muted)">~0.83ms cold</text>
+
+  <!-- Footer metrics -->
+  <g transform="translate(20, 200)">
+    <rect x="0" y="0" width="114" height="22" rx="5" fill="var(--green-bg)" stroke="var(--green-bd)"/>
+    <text x="57" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="var(--green-fg)">forbid(unsafe)</text>
+
+    <rect x="122" y="0" width="114" height="22" rx="5" fill="var(--rs-bg)" stroke="var(--rs-bd)"/>
+    <text x="179" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="var(--rs-fg)">rayon GIL-free</text>
+
+    <rect x="244" y="0" width="116" height="22" rx="5" fill="var(--blue-bg)" stroke="var(--blue-bd)"/>
+    <text x="302" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="var(--blue-fg)">static PSL trie</text>
+  </g>
+</svg>

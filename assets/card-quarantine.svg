@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 238" width="100%" role="img" aria-label="quarantine-py — Dead-Letter Queue for Python">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f8fa;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --green: #1a7f37;
+      --green-bg: rgba(26, 127, 55, 0.08);
+      --green-bd: rgba(26, 127, 55, 0.35);
+      --amber: #9a6700;
+      --amber-bg: rgba(154, 103, 0, 0.1);
+      --blue-bg: rgba(9, 105, 218, 0.08);
+      --blue-bd: rgba(9, 105, 218, 0.35);
+      --purple: #8250df;
+      --purple-bg: rgba(130, 80, 223, 0.08);
+      --purple-bd: rgba(130, 80, 223, 0.35);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --border: #30363d;
+        --text: #f0f6fc;
+        --muted: #8b949e;
+        --accent: #58a6ff;
+        --green: #3fb950;
+        --green-bg: rgba(63, 185, 80, 0.12);
+        --green-bd: rgba(63, 185, 80, 0.38);
+        --amber: #e3b341;
+        --amber-bg: rgba(210, 153, 34, 0.14);
+        --blue-bg: rgba(88, 166, 255, 0.12);
+        --blue-bd: rgba(88, 166, 255, 0.38);
+        --purple: #d2a8ff;
+        --purple-bg: rgba(163, 113, 247, 0.14);
+        --purple-bd: rgba(163, 113, 247, 0.4);
+      }
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace; }
+
+    @keyframes flowOk {
+      0% { transform: translate(0px, 0px); opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { transform: translate(192px, 0px); opacity: 0; }
+    }
+    @keyframes flowDlq {
+      0%, 38% { transform: translate(0px, 0px); opacity: 0; }
+      48% { opacity: 1; }
+      72% { transform: translate(96px, 0px); opacity: 1; }
+      100% { transform: translate(192px, 34px); opacity: 0; }
+    }
+    .pkt-ok { animation: flowOk 3s linear infinite; }
+    .pkt-dlq { animation: flowDlq 3s linear infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="q-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="var(--green)"/>
+      <stop offset="100%" stop-color="var(--amber)"/>
+    </linearGradient>
+    <clipPath id="q-clip">
+      <rect x="0.5" y="0.5" width="419" height="237" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#q-clip)">
+    <rect x="0" y="0" width="420" height="238" fill="var(--bg)"/>
+    <rect x="0" y="0" width="420" height="2.5" fill="url(#q-accent)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="419" height="237" rx="10" fill="none" stroke="var(--border)"/>
+
+  <!-- Header -->
+  <text x="20" y="30" class="mono" font-size="10.5" fill="var(--green)">01 // RESILIENCE</text>
+  <text x="400" y="30" text-anchor="end" class="mono" font-size="10.5" fill="var(--accent)">PyPI · conda-forge ↗</text>
+
+  <text x="20" y="58" class="sans" font-size="18.5" font-weight="700" fill="var(--text)">quarantine-py</text>
+  <text x="20" y="78" class="sans" font-size="12.5" fill="var(--muted)">One poisoned record shouldn't kill a 10,000-item batch job.</text>
+
+  <!-- Architecture Micro-Diagram -->
+  <rect x="20" y="94" width="380" height="90" rx="8" fill="var(--surface)" stroke="var(--border)"/>
+
+  <rect x="32" y="112" width="78" height="26" rx="5" fill="var(--bg)" stroke="var(--border)"/>
+  <text x="71" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="var(--text)">batch[10k]</text>
+
+  <rect x="162" y="112" width="88" height="26" rx="5" fill="var(--blue-bg)" stroke="var(--blue-bd)"/>
+  <text x="206" y="129" text-anchor="middle" class="mono" font-size="10.5" fill="var(--accent)">@quarantine</text>
+
+  <rect x="302" y="106" width="86" height="23" rx="5" fill="var(--green-bg)" stroke="var(--green-bd)"/>
+  <text x="345" y="121.5" text-anchor="middle" class="mono" font-size="10" fill="var(--green)">✓ commit</text>
+
+  <rect x="302" y="144" width="86" height="24" rx="5" fill="var(--amber-bg)" stroke="var(--amber)"/>
+  <text x="345" y="160" text-anchor="middle" class="mono" font-size="10" fill="var(--amber)">S3 / UC DLQ</text>
+
+  <path d="M 110 125 L 162 125" stroke="var(--border)" stroke-width="1.5"/>
+  <path d="M 250 118 L 302 118" stroke="var(--green)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <path d="M 250 129 C 276 129, 276 156, 302 156" fill="none" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+  <circle cx="110" cy="118" r="3" fill="var(--green)" class="pkt-ok"/>
+  <circle cx="110" cy="125" r="3" fill="var(--amber)" class="pkt-dlq"/>
+
+  <!-- Footer metrics -->
+  <g transform="translate(20, 200)">
+    <rect x="0" y="0" width="118" height="22" rx="5" fill="var(--green-bg)" stroke="var(--green-bd)"/>
+    <text x="59" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="var(--green)">90%+ branch cov</text>
+
+    <rect x="126" y="0" width="106" height="22" rx="5" fill="var(--blue-bg)" stroke="var(--blue-bd)"/>
+    <text x="179" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="var(--accent)">Atomic rename</text>
+
+    <rect x="240" y="0" width="128" height="22" rx="5" fill="var(--purple-bg)" stroke="var(--purple-bd)"/>
+    <text x="304" y="14.5" text-anchor="middle" class="mono" font-size="10.5" fill="var(--purple)">S3 · GCS · Redis</text>
+  </g>
+</svg>
